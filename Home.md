@@ -116,4 +116,6 @@ Following procedure have to follow by the user to act on the system. should have
 
 download the provided ctas.war and deploy it in apache tomcat as follow
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/3gNuTECQV5Y" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+![](https://youtu.be/3gNuTECQV5Y)
+
+[sf](https://youtu.be/3gNuTECQV5Y)
