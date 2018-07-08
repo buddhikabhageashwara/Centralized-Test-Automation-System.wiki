@@ -116,6 +116,4 @@ Following procedure have to follow by the user to act on the system. should have
 
 download the provided ctas.war and deploy it in apache tomcat as follow
 
-![](https://youtu.be/3gNuTECQV5Y)
 
-[sf](https://youtu.be/3gNuTECQV5Y)
