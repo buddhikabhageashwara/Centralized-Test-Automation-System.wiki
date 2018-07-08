@@ -54,7 +54,6 @@ That features are come with the commercial version of that tools or just only fo
 limited time period.
 
 ### TC Creation and Nature of the Users in the System
-
-[[File:CTAS TC creation flow.png|thumb|This describes levels to perform when creating a test cases in CTAS]]
+![]([[File:CTAS TC creation flow.png|thumb|This describes levels to perform when creating a test cases in CTAS]])
 
 Following procedure have to follow by the user to act on the system. should have an account for the user to pass the authentication process. After user is authorized to login to the system, user can create Test Cases within a Test Plan and also have to create Test Case Steps within a Test Case. After completing the Test Case creation, user can execute that created Test Cases. Test Case execute results can be viewed from reporting module according to user access levels. 
