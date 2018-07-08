@@ -53,8 +53,74 @@ are exist free tools that tools are restricted mostly requires functionalities f
 That features are come with the commercial version of that tools or just only for a
 limited time period.
 
-### TC Creation and Nature of the Users in the System
+### Other 
+
+### 1 TC Creation and Nature of the Users in the System
 
 ![](https://upload.wikimedia.org/wikipedia/commons/9/93/CTAS_TC_creation_flow.png)
 
 Following procedure have to follow by the user to act on the system. should have an account for the user to pass the authentication process. After user is authorized to login to the system, user can create Test Cases within a Test Plan and also have to create Test Case Steps within a Test Case. After completing the Test Case creation, user can execute that created Test Cases. Test Case execute results can be viewed from reporting module according to user access levels. 
+
+### 2. Permission Matrix
+
+![](https://commons.wikimedia.org/wiki/File:Permission_Matrix_CTAS.png)
+
+Users
+
+1. Level 1 user (Admin)
+
+Functionalities and Responsibilities: 
+
+* Create products
+* Created users are allocated to test plans according to managers, supervisors requests with proper access levels for create, delete, update test plans, test case and test case steps.
+* Create test plans
+* Create products
+
+Access levels:
+
+* Unlimited within the system
+
+1. Level 1 user (Admin)
+
+Functionalities and Responsibilities: 
+
+* Create products
+* Created users are allocated to test plans according to managers, supervisors requests with proper access levels for create, delete, update test plans, test case and test case steps.
+* Create test plans
+* Create products
+
+Access levels:
+
+* Unlimited within the system
+
+2. Level 2 user (Manager,Supervisor)
+
+Functionalities and Responsibilities: 
+
+Analyse test case execution results.
+Order to allocate users for test plans.
+Track the test case execution process of authorized test plans 
+
+Access levels:
+
+* If a level 1 user give access, can create test cases and test case steps. Can delete,update, execute too. But only within the authorized test plans.
+* Can view test plan execution results and logs and also allocated users for the test plan. But only within the authorized test plans.
+* Can’t create test plans and products.
+ 
+
+3. Level 3 user (tester)
+
+Functionalities and Responsibilities: 
+
+* Execute test cases.
+* Create test cases and test steps  
+
+Access levels:
+
+* If a level 1 user is given, access, should be able to create test cases and test case steps. Should be able to delete, update, execute too. But only within the authorized test plans.
+* Should be able to view test plan execution results for the test plan. But only within the authorized test plans.
+* Should not be able to create test plans and products. 
+
+
+
+
