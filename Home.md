@@ -63,7 +63,7 @@ Following procedure have to follow by the user to act on the system. should have
 
 ### 2. Permission Matrix
 
-![](https://commons.wikimedia.org/wiki/File:Permission_Matrix_CTAS.png)
+![](https://upload.wikimedia.org/wikipedia/commons/c/c1/Permission_Matrix_CTAS.png)
 
      1. Level 1 user (Admin)
 
