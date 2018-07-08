@@ -65,9 +65,7 @@ Following procedure have to follow by the user to act on the system. should have
 
 ![](https://commons.wikimedia.org/wiki/File:Permission_Matrix_CTAS.png)
 
-Users
-
-1. Level 1 user (Admin)
+     1. Level 1 user (Admin)
 
 Functionalities and Responsibilities: 
 
@@ -80,20 +78,7 @@ Access levels:
 
 * Unlimited within the system
 
-1. Level 1 user (Admin)
-
-Functionalities and Responsibilities: 
-
-* Create products
-* Created users are allocated to test plans according to managers, supervisors requests with proper access levels for create, delete, update test plans, test case and test case steps.
-* Create test plans
-* Create products
-
-Access levels:
-
-* Unlimited within the system
-
-2. Level 2 user (Manager,Supervisor)
+     2. Level 2 user (Manager,Supervisor)
 
 Functionalities and Responsibilities: 
 
@@ -108,7 +93,7 @@ Access levels:
 * Can’t create test plans and products.
  
 
-3. Level 3 user (tester)
+     3. Level 3 user (tester)
 
 Functionalities and Responsibilities: 
 
@@ -120,7 +105,4 @@ Access levels:
 * If a level 1 user is given, access, should be able to create test cases and test case steps. Should be able to delete, update, execute too. But only within the authorized test plans.
 * Should be able to view test plan execution results for the test plan. But only within the authorized test plans.
 * Should not be able to create test plans and products. 
-
-
-
 
