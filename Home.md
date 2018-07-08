@@ -112,3 +112,8 @@ Following procedure have to follow by the user to act on the system. should have
     * Should be able to view test plan execution results for the test plan. But only within the authorized test plans.
     * Should not be able to create test plans and products. 
 
+### Installation guide 
+
+download the provided ctas.war and deploy it in apache tomcat as follow
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/3gNuTECQV5Y" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
