@@ -7,4 +7,4 @@ Please refer following files and documents, for source code requests contact me 
 
 Supervised By:
 
-Mr. Ransara Wijethunga Software Engineer / Technology Specialist (C++,MillenniumFAST,ITCH,Native & Business/Finance Gateway Tech.) at MillenniumIT - Sri Lanka. +94772015468
+Mr. Ransara Wijethunga Software Engineer / Technology Specialist (C++,MillenniumFAST,ITCH,Native & Business/Finance Gateway Tech.) at MillenniumIT - Sri Lanka.
