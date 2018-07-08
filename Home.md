@@ -118,4 +118,4 @@ download the provided ctas.war and deploy it in apache tomcat as follow
 
 <a title="By Buddhikabhageashwara [CC BY-SA 4.0 
  (https://youtu.be/3gNuTECQV5Y
-)], from Wikimedia Commons" href="https://youtu.be/3gNuTECQV5Y"><img width="500" alt="CTAS Logo" src="https://upload.wikimedia.org/wikipedia/commons/d/d1/Deploy_CTAS_war_in_apache_tomcat.png"></a>  
+)], from Wikimedia Commons and you tube" href="https://youtu.be/3gNuTECQV5Y"><img width="500" alt="CTAS Logo" src="https://upload.wikimedia.org/wikipedia/commons/d/d1/Deploy_CTAS_war_in_apache_tomcat.png"></a>  
