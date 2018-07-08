@@ -57,15 +57,15 @@ are exist free tools that tools are restricted mostly requires functionalities f
 That features are come with the commercial version of that tools or just only for a
 limited time period.
 
-### Other 
+### 1.3 Other 
 
-### 1 TC Creation and Nature of the Users in the System
+### TC Creation and Nature of the Users in the System
 
 ![](https://upload.wikimedia.org/wikipedia/commons/9/93/CTAS_TC_creation_flow.png)
 
 Following procedure have to follow by the user to act on the system. should have an account for the user to pass the authentication process. After user is authorized to login to the system, user can create Test Cases within a Test Plan and also have to create Test Case Steps within a Test Case. After completing the Test Case creation, user can execute that created Test Cases. Test Case execute results can be viewed from reporting module according to user access levels. 
 
-### 2. Permission Matrix
+### Permission Matrix
 
 ![](https://upload.wikimedia.org/wikipedia/commons/c/c1/Permission_Matrix_CTAS.png)
 
