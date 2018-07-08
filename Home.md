@@ -1,4 +1,8 @@
-![](https://commons.wikimedia.org/wiki/File:CTAS_Logo.png)# Centralized Test Automation System
+# Centralized Test Automation System  
+
+<a title="By Buddhikabhageashwara [CC BY-SA 4.0 
+ (https://creativecommons.org/licenses/by-sa/4.0
+)], from Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:CTAS_Logo.png"><img width="100" alt="CTAS Logo" src="https://upload.wikimedia.org/wikipedia/commons/a/a8/CTAS_Logo.png"></a>  
 
 ### 1.1 Introduction
 
