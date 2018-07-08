@@ -1,4 +1,4 @@
-# Centralized Test Automation System
+![](https://commons.wikimedia.org/wiki/File:CTAS_Logo.png)# Centralized Test Automation System
 
 ### 1.1 Introduction
 
