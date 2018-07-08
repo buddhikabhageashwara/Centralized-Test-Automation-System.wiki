@@ -1,4 +1,4 @@
-Please refer following files and documents, for source code requests contact me from buddhikaalwis22@gmail.com and for any other inquires
+Please refer following files and documents, for source code requests contact me throgh buddhikaalwis22@gmail.com and for any other inquires
 
     1. Centralized_Test_Automation_System.pdf
     2. System_Installation_Guide.pdf
